@@ -29,7 +29,7 @@ Originally based on the official [Next.js Learn](https://nextjs.org/learn) curri
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/IlkkaNolvi/Project.git
    cd nextjs-dashboard
    ```
 
